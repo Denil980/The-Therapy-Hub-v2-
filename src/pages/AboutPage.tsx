@@ -210,7 +210,7 @@ export const AboutPage: React.FC = () => {
                   {CERTIFICATIONS.map((cert) => (
                     <div
                       key={cert.code}
-                      className="rounded-2xl bg-[#FBFCF5] border border-[#D9EBC8] border-l-4 border-l-[#314C19] p-3.5 shadow-xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-3"
+                      className="rounded-2xl bg-[#FBFCF5] border border-[#D9EBC8] p-3.5 shadow-xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-3"
                     >
                       <div className="rounded-xl overflow-hidden border border-[#D9EBC8]/80 bg-white aspect-[20/13]">
                         <img
