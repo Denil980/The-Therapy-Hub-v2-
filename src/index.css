@@ -1,0 +1,281 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #314C19;
+  --color-primary-hover: #253B12;
+  --color-leaf: #557A29;
+  --color-light-green: #D9EBC8;
+  --color-pale-mint: #F2FAE9;
+  --color-soft-sage: #E6F2D8;
+  --color-cream: #FBFCF5;
+  --color-dark-text: #172619;
+  --color-muted-text: #59634F;
+
+  --font-heading: "Brandon Text", "Brandon Grotesque", "Nunito Sans", "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Brandon Text", "Brandon Grotesque", "Nunito Sans", "Poppins", sans-serif;
+  --font-sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-dark-text);
+    background-color: var(--color-cream);
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: -0.015em;
+  }
+}
+
+.botanical-gradient {
+  background: linear-gradient(135deg, #FBFCF5 0%, #F2FAE9 55%, #E4F2D4 100%);
+}
+
+.botanical-section-soft {
+  background: linear-gradient(180deg, #F2FAE9 0%, #FBFCF5 100%);
+}
+
+.card-botanical {
+  background-color: #FFFFFF;
+  border: 1px solid #D9EBC8;
+  border-radius: 1rem;
+  box-shadow: 0 8px 28px -8px rgba(49, 76, 25, 0.07);
+}
+
+/* Motion & Scroll Reveal Utilities */
+@keyframes tth-cursor-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+@keyframes tth-fade-scale-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes tth-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.tth-typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -0.12em;
+  background-color: #557A29;
+  animation: tth-cursor-blink 0.85s step-end infinite;
+}
+
+.tth-modal-enter {
+  animation: tth-fade-scale-in 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tth-backdrop-enter {
+  animation: tth-backdrop-in 220ms ease-out both;
+}
+
+.tth-filter-enter {
+  animation: tth-fade-scale-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes tth-card-pop-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.tth-card-stagger {
+  animation: tth-card-pop-in 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Premium Intro Splash Sequence */
+@keyframes tth-ring-trace {
+  0% {
+    stroke-dashoffset: 502;
+    opacity: 0.2;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.45;
+  }
+}
+
+@keyframes tth-logo-illuminate {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+    filter: brightness(0.35) blur(4px) drop-shadow(0 0 0px rgba(217, 235, 200, 0));
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.02);
+    filter: brightness(1.18) blur(0px) drop-shadow(0 0 32px rgba(180, 218, 142, 0.45));
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: brightness(1.04) blur(0px) drop-shadow(0 0 18px rgba(166, 200, 133, 0.28));
+  }
+}
+
+@keyframes tth-sheen-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateX(180%) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+@keyframes tth-intro-text-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+    letter-spacing: 0.24em;
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    letter-spacing: 0.16em;
+  }
+}
+
+.tth-ring-trace {
+  stroke-dasharray: 502;
+  stroke-dashoffset: 502;
+  animation: tth-ring-trace 1150ms cubic-bezier(0.22, 1, 0.36, 1) 80ms forwards;
+}
+
+.tth-logo-illuminate {
+  animation: tth-logo-illuminate 1200ms cubic-bezier(0.22, 1, 0.36, 1) 180ms both;
+}
+
+.tth-sheen-sweep {
+  animation: tth-sheen-sweep 1000ms cubic-bezier(0.22, 1, 0.36, 1) 650ms both;
+}
+
+.tth-intro-text-up {
+  animation: tth-intro-text-up 750ms cubic-bezier(0.22, 1, 0.36, 1) 700ms both;
+}
+
+/* CSS Scroll Snap & Section Fade-Out Transition */
+@media (min-width: 1024px) {
+  html.tth-scroll-snap {
+    scroll-snap-type: y proximity;
+  }
+
+  .tth-snap-section {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    transition: opacity 550ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .tth-section-fade-out {
+    opacity: 0.22;
+    transform: scale(0.985);
+  }
+}
+
+/* Booking Form Checkmark Morph & Pulsing Lotus */
+@keyframes tth-check-draw {
+  from {
+    stroke-dashoffset: 32;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes tth-lotus-pulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 6px rgba(85, 122, 41, 0.25));
+  }
+  50% {
+    transform: scale(1.09);
+    filter: drop-shadow(0 0 16px rgba(85, 122, 41, 0.45));
+  }
+}
+
+.tth-check-draw {
+  stroke-dasharray: 32;
+  stroke-dashoffset: 32;
+  animation: tth-check-draw 420ms cubic-bezier(0.22, 1, 0.36, 1) 180ms forwards;
+}
+
+.tth-lotus-pulse {
+  animation: tth-lotus-pulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.tth-scroll-snap {
+    scroll-snap-type: none;
+  }
+  .tth-section-fade-out {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .tth-typing-cursor {
+    animation: none;
+    opacity: 0;
+  }
+  .tth-modal-enter,
+  .tth-backdrop-enter,
+  .tth-filter-enter,
+  .tth-card-stagger,
+  .tth-ring-trace,
+  .tth-logo-illuminate,
+  .tth-sheen-sweep,
+  .tth-intro-text-up,
+  .tth-check-draw,
+  .tth-lotus-pulse {
+    animation: none !important;
+  }
+}
