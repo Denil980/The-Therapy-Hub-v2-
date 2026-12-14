@@ -288,17 +288,14 @@ export const TreatmentsPage: React.FC = () => {
       ))}
 
       {/* Section 6 — Final Appointment CTA */}
-      <section className="relative overflow-hidden bg-gradient-to-r from-[#314C19] via-[#3D5E20] to-[#314C19] text-[#FBFCF5] py-14 lg:py-16">
-        <LeafCorner position="top-left" light className="opacity-20" />
-        <LeafCorner position="bottom-right" light className="opacity-20" />
-
+      <section className="relative overflow-hidden bg-[#F2FAE9] border-t border-[#D9EBC8] text-[#172619] py-14 lg:py-16">
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
           <Reveal direction="left" className="text-center lg:text-left max-w-2xl">
             <AnimatedHeading
               text="Not Sure Which Treatment Is Right for You?"
-              className="font-heading text-3xl sm:text-4xl font-bold text-white"
+              className="font-heading text-3xl sm:text-4xl font-bold text-[#172619]"
             />
-            <p className="mt-2.5 text-base text-[#D9EBC8]">
+            <p className="mt-2.5 text-base text-[#59634F]">
               Contact The Therapy Hub to discuss your rehabilitation and treatment needs.
             </p>
           </Reveal>
@@ -310,14 +307,14 @@ export const TreatmentsPage: React.FC = () => {
           >
             <Link
               to="/book-appointment"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#FBFCF5] hover:bg-[#E6F2D8] active:scale-[0.98] text-[#314C19] text-sm font-semibold shadow-md transition-all"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#314C19] hover:bg-[#253B12] active:scale-[0.98] text-[#FBFCF5] text-sm font-semibold shadow-md transition-all"
             >
               <CalendarCheck className="w-4 h-4" />
               <span>Book Appointment</span>
             </Link>
             <a
               href={CLINIC_INFO.phoneHref}
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-transparent hover:bg-[#FBFCF5]/10 text-[#FBFCF5] border border-[#D9EBC8]/60 text-sm font-semibold transition-all"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#FBFCF5] hover:bg-[#E6F2D8] text-[#314C19] border border-[#D9EBC8] text-sm font-semibold transition-all"
             >
               <Phone className="w-4 h-4" />
               <span>Call Now</span>

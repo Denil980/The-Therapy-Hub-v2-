@@ -229,27 +229,35 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
             {/* Left Copy */}
             <div className="lg:col-span-6 space-y-5">
-              <h1 className="font-heading text-3xl sm:text-4xl lg:text-[2.95rem] font-bold text-[#172619] leading-[1.12]">
-                <TypingText
-                  text="You Are in Safe Hands — Comprehensive Care for Better Recovery"
-                  accentWord="Recovery"
-                  speedMs={32}
-                  startDelayMs={120}
-                />
+              <h1 className="font-heading text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold text-[#172619] leading-[1.12]">
+                <span className="block">
+                  <TypingText
+                    text="You Are in Safe Hands —"
+                    speedMs={30}
+                    startDelayMs={100}
+                    showCursor={false}
+                  />
+                </span>
+                <span className="block mt-1">
+                  <TypingText
+                    text="Care for Better Recovery"
+                    accentWord="Recovery"
+                    speedMs={30}
+                    startDelayMs={780}
+                  />
+                </span>
               </h1>
 
               <Reveal direction="up" delayMs={220} className="space-y-3 max-w-xl">
                 <p className="text-base sm:text-[1.03rem] text-[#59634F] leading-relaxed">
-                  At The Therapy Hub, we bring together clinical rehabilitation and time-tested
-                  holistic care so you feel supported at every step. Led by{' '}
-                  {CLINIC_INFO.therapistName} ({CLINIC_INFO.qualifications}), every session is
-                  thoughtfully paced around your comfort, helping you regain strength and move
-                  with greater ease.
+                  At The Therapy Hub, we unite clinical rehabilitation and holistic care so you
+                  feel supported at every step. Led by {CLINIC_INFO.therapistName} (
+                  {CLINIC_INFO.qualifications}), each session is paced around your comfort.
                 </p>
                 <p className="text-base sm:text-[1.03rem] text-[#59634F] leading-relaxed">
                   From Cupping Therapy (Hijamah) and Orthopaedic or Neurological Rehabilitation to
-                  IASTM, Myofascial Release, and Kinesiology Taping, you are in safe hands with
-                  personalised care designed for lasting recovery.
+                  IASTM, Myofascial Release, and Kinesiology Taping, you are in safe hands for
+                  lasting recovery.
                 </p>
               </Reveal>
 
